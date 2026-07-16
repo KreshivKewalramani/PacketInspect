@@ -32,7 +32,7 @@ PacketInspect captures and analyzes network packets at the link layer, parsing I
 
 ```bash
 # Clone or download the project
-git clone <repo-url>
+git clone https://github.com/KreshivKewalramani/PacketInspect
 cd PacketInspect
 
 # No external dependencies required (uses Python stdlib)
